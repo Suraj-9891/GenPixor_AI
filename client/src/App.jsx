@@ -16,7 +16,7 @@ import Refund from './pages/Refund'
 import Contact from './pages/Contact'
 
 
-export const serverUrl="http://localhost:8000"
+export const serverUrl="https://genpixor-ai.onrender.com"
 
 const App = () => {
   useGetCurrentUser()
