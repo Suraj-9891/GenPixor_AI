@@ -11,6 +11,7 @@ import { FaHeart, FaCode } from "react-icons/fa";
 import { SiReact } from "react-icons/si";
 import { Sparkles } from "lucide-react";
 import { HiOutlineCubeTransparent } from "react-icons/hi2";
+import { FaDollarSign } from "react-icons/fa"; // ya koi aur pricing icon
 
 import {
   FaInfoCircle,
@@ -155,9 +156,10 @@ const Home = () => {
           </div>
 
           <div className="flex items-center gap-5">
-            <div
-              className="
-    flex items-center justify-center
+           <div
+  className="
+    hidden md:flex
+    items-center justify-center
     px-4 py-2 md:px-5 md:py-2
     rounded-lg
     text-sm font-medium
@@ -167,11 +169,11 @@ const Home = () => {
     transition-all duration-300
     group
   "
-              onClick={() => navigate("/pricing")}
-            >
-              <FiDollarSign className="ml-2 w-4 h-4 text-zinc-400 group-hover:text-white transition-colors duration-300" />
-              <span className="group-hover:underline">Pricing</span>
-            </div>
+  onClick={() => navigate("/pricing")}
+>
+  <FiDollarSign className="ml-2 w-4 h-4 text-zinc-400 group-hover:text-white transition-colors duration-300" />
+  <span className="group-hover:underline">Pricing</span>
+</div>
             {userData && (
               <div
                 className=" hidden md:flex  items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border-white/10 text-sm cursor-pointer hover:bg-white/10 transition"
@@ -590,7 +592,7 @@ const Home = () => {
                 Company
               </h2>
 
-              <div className="flex flex-col space-y-2 text-sm">
+              <div className="flex flex-col space-y-1 text-sm">
                 <Link
                   to="/about"
                   className="group flex items-center gap-3 px-3 py-2 rounded-lg
@@ -680,11 +682,29 @@ const Home = () => {
                     Contact
                   </span>
                 </Link>
+
+                 <Link
+                  to="/pricing"
+                  className="group flex items-center gap-3 px-3 py-2 rounded-lg
+                 transition-all duration-300
+                 hover:bg-white/5 hover:translate-x-1"
+                >
+                  <FaDollarSign
+            className="text-green-500       /* Pricing color */
+             group-hover:text-green-400  /* Hover me thoda lighter */
+             group-hover:scale-110 
+             transition duration-300"
+/>
+
+                  <span className="group-hover:text-white transition">
+                    Pricing
+                  </span>
+                </Link>
               </div>
             </div>
 
             {/* Support Section */}
-            <div className="space-y-8">
+            <div className="space-y-10">
               <h2 className="text-white font-semibold tracking-wide text-lg">
                 Support
               </h2>
