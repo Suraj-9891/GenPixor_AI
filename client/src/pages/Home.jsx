@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import LoginModal from "../components/loginModal";
+import LoginModal from "../components/LoginModal";
 import { useDispatch, useSelector } from "react-redux";
 import { Coins } from "lucide-react";
 import { serverUrl } from "../App";

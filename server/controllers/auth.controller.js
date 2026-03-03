@@ -26,8 +26,8 @@ export const googleAuth = async (req, res) => {
 
     res.cookie("token", token, {
       httpOnly: true,
-      secure: false, // dev mode
-      sameSite: "strict",
+      secure:  true, // dev mode
+      sameSite: "none",
       maxAge: 7 * 24 * 60 * 60 * 1000,
     });
 
@@ -45,8 +45,8 @@ export const logOut = async (req, res) => {
   try {
     return res.clearCookie("token", {
       httpOnly: true,
-      secure: false, // 🔥 FIX: defined
-      sameSite: "strict",
+      secure: true, // 🔥 FIX: defined
+      sameSite: "none",
     }).json({ message: "Logged out successfully" });
   } catch (error) {
     return res

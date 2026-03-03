@@ -6,7 +6,7 @@ import { useSelector } from 'react-redux'
 import Dashboard from './pages/Dashboard'
 import Generate from './pages/Generate'
 import WebsiteEditor from './pages/Editor'
-import LiveSite from './pages/liveSite'
+import LiveSite from './pages/LiveSite'
 import Pricing from './pages/Pricing'
 import About from './pages/about'
 import Term from './pages/terms'
@@ -16,7 +16,7 @@ import Refund from './pages/Refund'
 import Contact from './pages/Contact'
 
 
-export const serverUrl="http://localhost:8000"
+export const serverUrl="https://genpixor-ai.onrender.com"
 
 const App = () => {
   useGetCurrentUser()
