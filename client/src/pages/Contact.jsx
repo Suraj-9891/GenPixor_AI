@@ -38,7 +38,7 @@ const Contact = () => {
             <div className="bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur-xl">
               <FaEnvelope className="text-indigo-400 text-xl mb-3" />
               <h3 className="text-white font-semibold mb-1">Email Support</h3>
-              <p className="text-sm text-zinc-400">support@genweb.ai</p>
+              <p className="text-sm text-zinc-400">support@genPixor.ai</p>
             </div>
 
             {/* Phone */}

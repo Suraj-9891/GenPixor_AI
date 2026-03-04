@@ -18,7 +18,7 @@ const Privacy = () => {
             Privacy Policy
           </h1>
           <p className="text-zinc-400 max-w-2xl mx-auto">
-            Your privacy matters. This policy explains how GenWeb.ai collects,
+            Your privacy matters. This policy explains how GenPixor.ai collects,
             uses, and protects your data.
           </p>
         </motion.div>
@@ -98,14 +98,14 @@ const Privacy = () => {
             Additional Information
           </h3>
           <p className="text-sm text-zinc-400 leading-relaxed mb-4">
-            By using GenWeb.ai, you agree to this privacy policy. We may update
+            By using GenPixor.ai, you agree to this privacy policy. We may update
             this policy periodically. Continued use of the platform indicates
             acceptance of any updates.
           </p>
 
           <p className="text-sm text-zinc-400 leading-relaxed">
             If you have questions about this policy, contact us at{" "}
-            <span className="text-white">support@genweb.ai</span>.
+            <span className="text-white">support@Fixor.ai</span>.
           </p>
         </motion.div>
 

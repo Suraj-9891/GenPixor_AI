@@ -36,13 +36,13 @@ function Term() {
           <Section
             icon={<FileText size={18} />}
             title="Acceptance of Terms"
-            content="By accessing or using GenWeb.ai, you agree to be bound by these Terms. If you do not agree, please do not use our services."
+            content="By accessing or using GenPixor.ai, you agree to be bound by these Terms. If you do not agree, please do not use our services."
           />
 
           <Section
             icon={<Sparkles size={18} />}
             title="Use of Service"
-            content="GenWeb.ai allows users to generate websites using AI. You agree to use the platform responsibly and not generate harmful, illegal, or abusive content."
+            content="GenPixor.ai allows users to generate websites using AI. You agree to use the platform responsibly and not generate harmful, illegal, or abusive content."
           />
 
           <Section
@@ -60,7 +60,7 @@ function Term() {
           <Section
             icon={<ShieldCheck size={18} />}
             title="Intellectual Property"
-            content="You retain ownership of content you create. However, GenWeb.ai may use anonymized data to improve AI models."
+            content="You retain ownership of content you create. However, GenPixor.ai may use anonymized data to improve AI models."
           />
 
           <Section
@@ -72,7 +72,7 @@ function Term() {
           {/* Footer Note */}
           <div className="pt-6 border-t border-white/10 text-sm text-zinc-500">
             If you have any questions regarding these Terms, contact us at{" "}
-            <span className="text-white">support@genweb.ai</span>
+            <span className="text-white">support@genpixor.ai</span>
           </div>
         </motion.div>
       </div>

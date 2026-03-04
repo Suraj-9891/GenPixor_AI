@@ -111,10 +111,13 @@ function Generate() {
             >
               <ArrowLeft size={16} />
             </button>
-            <h1 className="text-lg font-semibold">
-              GenPixor
-              <span className="text-zinc-400">.ai</span>
-            </h1>
+              <span
+                  className="  text-xl font-bold tracking-wide
+          bg-gradient-to-r from-white via-indigo-300 to-purple-400
+          bg-clip-text text-transparent"
+                >
+                  GenPixor.ai
+                </span>
           </div>
         </div>
       </div>

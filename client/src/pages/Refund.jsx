@@ -18,7 +18,7 @@ function Refund() {
           </h1>
           <p className="text-zinc-400 max-w-2xl mx-auto">
             We aim to provide a transparent and fair refund policy for all
-            GenWeb.ai users.
+            GenPixor.ai users.
           </p>
         </motion.div>
 
@@ -98,7 +98,7 @@ function Refund() {
           </h3>
 
           <p className="text-sm text-zinc-400 leading-relaxed mb-4">
-            By purchasing credits or subscriptions on GenWeb.ai, you agree to
+            By purchasing credits or subscriptions on GenPixor.ai, you agree to
             this refund policy. We reserve the right to approve or deny refund
             requests based on usage and eligibility.
           </p>
@@ -110,7 +110,7 @@ function Refund() {
 
           <p className="text-sm text-zinc-400 leading-relaxed">
             For assistance, contact us at{" "}
-            <span className="text-white">support@genweb.ai</span>.
+            <span className="text-white">support@genPixor.ai</span>.
           </p>
         </motion.div>
 

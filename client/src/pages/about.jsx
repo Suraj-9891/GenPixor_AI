@@ -21,11 +21,11 @@ function About() {
           className="text-center mb-16"
         >
           <h1 className="text-4xl md:text-5xl font-bold text-white tracking-tight mb-5">
-            About <span className="text-purple-400">GenWeb.ai</span>
+            About <span className="text-purple-400">GenPixor.ai</span>
           </h1>
 
           <p className="text-zinc-400 max-w-2xl mx-auto text-sm md:text-base leading-relaxed">
-            GenWeb.ai is a next-generation AI website builder designed to help creators,
+            GenPixor.ai is a next-generation AI website builder designed to help creators,
             startups, and businesses launch stunning websites instantly without writing code.
           </p>
         </motion.div>
@@ -43,7 +43,7 @@ function About() {
           <div className="relative space-y-6">
             <p className="text-zinc-400 leading-relaxed">
               We believe building a website should be simple, fast, and accessible to everyone.
-              With GenWeb.ai, you can describe your idea in plain text and let AI generate a
+              With GenPixor.ai, you can describe your idea in plain text and let AI generate a
               fully responsive, production-ready website within minutes.
             </p>
 
