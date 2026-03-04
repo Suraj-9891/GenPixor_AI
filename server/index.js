@@ -15,7 +15,10 @@ const port=process.env.PORT || 5000
 app.use(express.json())
 app.use(cookieParser())
 app.use(cors({
-    origin: "https://genpixor-ai-1.onrender.com",
+     origin: [
+    "https://genpixor-ai-1.onrender.com",  // Render default
+    "https://www.genpixor.com"             // Custom domain
+  ],
     credentials:true
 }))
 
