@@ -110,7 +110,7 @@ function Refund() {
 
           <p className="text-sm text-zinc-400 leading-relaxed">
             For assistance, contact us at{" "}
-            <span className="text-white">support@genPixor.ai</span>.
+            <span className="text-white">support@genpixor.ai</span>.
           </p>
         </motion.div>
 
