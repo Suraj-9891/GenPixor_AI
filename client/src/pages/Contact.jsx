@@ -38,21 +38,21 @@ const Contact = () => {
             <div className="bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur-xl">
               <FaEnvelope className="text-indigo-400 text-xl mb-3" />
               <h3 className="text-white font-semibold mb-1">Email Support</h3>
-              <p className="text-sm text-zinc-400">support@genPixor.ai</p>
+              <p className="text-sm text-zinc-400">support@genpixor.ai</p>
             </div>
 
             {/* Phone */}
             <div className="bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur-xl">
               <FaPhoneAlt className="text-purple-400 text-xl mb-3" />
               <h3 className="text-white font-semibold mb-1">Phone</h3>
-              <p className="text-sm text-zinc-400">+91 12345 67890</p>
+              <p className="text-sm text-zinc-400">+91 8210601978</p>
             </div>
 
             {/* Location */}
             <div className="bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur-xl">
               <FaMapMarkerAlt className="text-pink-400 text-xl mb-3" />
               <h3 className="text-white font-semibold mb-1">Location</h3>
-              <p className="text-sm text-zinc-400">India (Remote-first team)</p>
+              <p className="text-sm text-zinc-400">Jaipur, Rajasthan, India</p>
             </div>
           </motion.div>
 

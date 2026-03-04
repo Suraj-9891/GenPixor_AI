@@ -21,8 +21,15 @@ function About() {
           className="text-center mb-16"
         >
           <h1 className="text-4xl md:text-5xl font-bold text-white tracking-tight mb-5">
-            About <span className="text-purple-400">GenPixor.ai</span>
+            About:    <span
+                  className="  text-xxl font-bold tracking-wide
+          bg-gradient-to-r from-white via-indigo-300 to-purple-400
+          bg-clip-text text-transparent"
+                >
+                  GenPixor.ai
+                </span>
           </h1>
+        
 
           <p className="text-zinc-400 max-w-2xl mx-auto text-sm md:text-base leading-relaxed">
             GenPixor.ai is a next-generation AI website builder designed to help creators,
