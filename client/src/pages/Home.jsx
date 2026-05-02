@@ -729,7 +729,7 @@ const Home = () => {
               </div>
 
               {/* Phone */}
-              <div className="flex items-start gap-4 text-sm">
+              {/* <div className="flex items-start gap-4 text-sm">
                 <div className="p-2 rounded-lg bg-indigo-500/10 text-indigo-400">
                   <FaPhoneAlt size={16} />
                 </div>
@@ -739,13 +739,13 @@ const Home = () => {
                     Phone
                   </p>
                   <a
-                    href="tel:+918210601978"
+                    href="tel:+91-123456890"
                     className="hover:text-white transition"
                   >
-                    +91 8210601978
+                    +91-1234567890
                   </a>
                 </div>
-              </div>
+              </div> */}
 
               {/* Location */}
               <div className="flex items-start gap-4 text-sm">
@@ -793,7 +793,7 @@ const Home = () => {
                 </span>
 
                 <a
-                  href="https://suraj-9891.github.io/Suraj_Portfolio_web_2025/"
+                  href="https://www.genpixor.com/"
                   className="relative text-white font-semibold 
       transition-all duration-300
       hover:text-indigo-400
